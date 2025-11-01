@@ -2,8 +2,6 @@
 
 A simple static web gallery to showcase our wedding photos and videos — built with pure HTML, CSS, and JavaScript, hosted on AWS S3 + CloudFront.
 
-![screenshot](docs/preview.png)
-
 ---
 
 ## 🌸 Features
