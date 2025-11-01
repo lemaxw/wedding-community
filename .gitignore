@@ -1,0 +1,30 @@
+# Personal / private data
+data/
+images/
+thumbnails/
+videos/
+
+# Environment & system
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.env
+.venv/
+
+# VSCode / JetBrains / other IDEs
+.vscode/
+.idea/
+
+# Node (in case future use)
+node_modules/
+
+# Build outputs
+dist/
+build/

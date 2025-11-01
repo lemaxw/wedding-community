@@ -1,0 +1,17 @@
+# .s3ignore
+
+# Ignore build/development files
+.git/*
+node_modules/*
+*.md
+*.log
+.env
+__pycache__/*
+*.zip
+*.tar
+.DS_Store
+lambda_presign_and_save.py
+# *.json
+server.js
+sync-s3.sh
+.s3ignore
