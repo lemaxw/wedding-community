@@ -62,7 +62,7 @@ Write data/photos.json grouped by year and sorted by date
 Set your environment variables:
 
 ```bash
-export AWS_WEDDING_BUCKET=s3://wedding.lemaxw.xyz
+export AWS_WEDDING_BUCKET=s3://wedding.yourdomain.xyz
 export AWS_WEDDING_DISTRIBUTION_CLOUDFRONT_ID=E123ABC456
 export AWS_PROFILE=myawsprofile
 ```
